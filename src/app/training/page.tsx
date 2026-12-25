@@ -158,8 +158,10 @@ export default function TrainingPage() {
         <p className="text-xl lg:text-2xl font-bold mb-4">
           <span className="text-sub03 tracking-widest">お申し込み・お問い合わせ</span>はこちら
         </p>
+        {/* 「日程のご相談」とは書かない。研修の内容・日程・受講料は、どの企業様にも同じ条件でご案内しているため
+            （企業ごとに日程を変えられると読める書き方を避ける。2026-12-25） */}
         <p className="text-sm lg:text-base mb-6">
-          受講人数・日程のご相談も承ります。会社名・ご担当者様名・ご連絡先をお送りください。
+          受講人数のご相談も承ります。会社名・ご担当者様名・ご連絡先をお送りください。
           <br className="max-md:hidden" />
           後日担当者よりご連絡いたします。
         </p>
